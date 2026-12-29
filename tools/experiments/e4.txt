@@ -1,0 +1,3 @@
+compute_skinning|LAB.off("via.render.ComputeSkinning")|LAB.on()
+gpu_cloth|LAB.off("via.dynamics.GpuCloth")|LAB.on()
+stamp|LAB.off("via.render.Stamp")|LAB.on()

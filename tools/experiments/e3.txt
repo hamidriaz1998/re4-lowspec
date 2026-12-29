@@ -1,0 +1,17 @@
+black_only|print("ok")|print("")
+mod_off|LAB.cfg():call("set_ShadowCacheEnable",false)|LAB.cfg():call("set_ShadowCacheEnable",true)
+effects|LAB.H=LAB.hidden LAB.hide("via.effect.EffectPlayer")|LAB.show() LAB.hidden=LAB.H
+meshes|LAB.off("via.render.Mesh")|LAB.on()
+composite|LAB.off("via.render.CompositeMesh")|LAB.on()
+foliage|LAB.H=LAB.hidden LAB.hide("via.landscape.Foliage")|LAB.show() LAB.hidden=LAB.H
+light_probes|LAB.off("via.render.LightProbes")|LAB.on()
+cubemaps|LAB.off("via.render.LocalCubemap")|LAB.on()
+ibl|LAB.off("via.render.IBL")|LAB.on()
+swing_wind|LAB.off("via.render.SwingWind")|LAB.on()
+rt_operators|LAB.off("via.render.RenderTargetOperator")|LAB.on()
+primitives|LAB.off("via.render.Primitive")|LAB.on()
+fog_volumes|LAB.off("via.render.VolumetricFog")|LAB.on()
+streaming_off|LAB.sr("DisableStreamingTexture",true)|LAB.sr("DisableStreamingTexture",false)
+swing_update|LAB.sr("SwingUpdate",false) LAB.sr("SwingEnable",false)|LAB.sr("SwingUpdate",true) LAB.sr("SwingEnable",true)
+pretransform|LAB.pt=LAB.r("PreTransformEnable") print(LAB.pt) LAB.sr("PreTransformEnable",not LAB.pt)|LAB.sr("PreTransformEnable",LAB.pt)
+async_off|LAB.sr("AsyncEnable",false)|LAB.sr("AsyncEnable",true)

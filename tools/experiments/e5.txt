@@ -1,0 +1,4 @@
+enemies_hidden|LAB.foe(false)|LAB.foe(true)
+enemies_no_shadow|LAB.foesh(false)|LAB.foesh(true)
+enemies_lod_3|LAB.foelod(1,3)|LAB.foelod(0)
+enemies_hidden_again|LAB.foe(false)|LAB.foe(true)

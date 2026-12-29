@@ -1,0 +1,5 @@
+# Saves, other people's files and machine-specific copies stay out.
+backup/
+reframework-zip/
+launcher/49-re4-clocks.rules
+__pycache__/

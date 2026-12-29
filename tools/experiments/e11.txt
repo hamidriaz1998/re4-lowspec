@@ -1,0 +1,5 @@
+group_sm14_522|LAB.cset(function(r) return table.concat(r.paths," "):match("sm14_522") end,false)|LAB.cset(function(r) return true end,true)
+group_sm12_517|LAB.cset(function(r) return table.concat(r.paths," "):match("sm12_517") end,false)|LAB.cset(function(r) return true end,true)
+group_sm15_513|LAB.cset(function(r) return table.concat(r.paths," "):match("sm15_513") end,false)|LAB.cset(function(r) return true end,true)
+group_sm11|LAB.cset(function(r) return table.concat(r.paths," "):match("sm11_") end,false)|LAB.cset(function(r) return true end,true)
+people_lod|LAB.lod("^ch",2)|LAB.lodback()

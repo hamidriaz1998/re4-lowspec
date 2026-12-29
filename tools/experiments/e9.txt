@@ -1,0 +1,8 @@
+composite_near_0_20|LAB.cset(function(r) return r.dist<20 end,false)|LAB.cset(function(r) return true end,true)
+composite_20_60|LAB.cset(function(r) return r.dist>=20 and r.dist<60 end,false)|LAB.cset(function(r) return true end,true)
+composite_over_60|LAB.cset(function(r) return r.dist>=60 end,false)|LAB.cset(function(r) return true end,true)
+composite_all|LAB.cset(function(r) return true end,false)|LAB.cset(function(r) return true end,true)
+fog_volumes|LAB.off("via.render.VolumetricFog")|LAB.on()
+async_off|LAB.sr("AsyncEnable",false)|LAB.sr("AsyncEnable",true)
+no_moon_light|LAB.off("via.render.DirectionalLight")|LAB.on()
+foliage|LAB.hide("via.landscape.Foliage")|LAB.show()

@@ -1,0 +1,10 @@
+// Lets one user start the RE4 clock helper without a password. It matches this one root-owned file only.
+polkit.addRule(function(action, subject) {
+    if (action.id == "org.freedesktop.policykit.exec" &&
+        action.lookup("program") == "/usr/local/bin/re4-clocks" &&
+        action.lookup("command_line") == "/usr/local/bin/re4-clocks" &&
+        action.lookup("user") == "root" &&
+        subject.user == "@USER@" && subject.local && subject.active) {
+        return polkit.Result.YES;
+    }
+});

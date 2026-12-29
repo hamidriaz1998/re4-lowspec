@@ -1,0 +1,86 @@
+[
+    {
+        "base_ms": 61.03030303030334,
+        "ms": 37.523364485981446,
+        "saved_ms": 23.50693854432189,
+        "touched": "ShadowCacheEnable was false",
+        "tweak": "shadow_cache"
+    },
+    {
+        "base_ms": 61.000000000000156,
+        "ms": 36.08108108108104,
+        "saved_ms": 24.91891891891912,
+        "touched": "SpotLight 173/189, PointLight 4/4, IESLight 0/0, CapsuleSpotLight 0/0",
+        "tweak": "light_shadows"
+    },
+    {
+        "base_ms": 60.08955223880613,
+        "ms": 58.98529411764741,
+        "saved_ms": 1.1042581211587148,
+        "touched": "ShadowQuality was 1",
+        "tweak": "shadow_lowest"
+    },
+    {
+        "base_ms": 60.878787878787456,
+        "ms": 60.71212121212129,
+        "saved_ms": 0.16666666666616692,
+        "touched": "SwingOnShadowEnable was nil, UserVertexShaderOnShadowEnable was nil",
+        "tweak": "shadow_anim"
+    },
+    {
+        "base_ms": 60.92424242424179,
+        "ms": 58.86764705882332,
+        "saved_ms": 2.0565953654184668,
+        "touched": "VolumetricFogControl 1/1, VolumetricFog 1/2, LightShaft 0/0",
+        "tweak": "fog"
+    },
+    {
+        "base_ms": 61.16666666666719,
+        "ms": 60.96969696969698,
+        "saved_ms": 0.19696969697020705,
+        "touched": "MeshQuality was 1",
+        "tweak": "mesh_lowest"
+    },
+    {
+        "base_ms": 61.318181818181344,
+        "ms": 60.93939393939381,
+        "saved_ms": 0.3787878787875343,
+        "touched": "ReducedTransparentBuffer was 2, TransparentBufferQuality was 5",
+        "tweak": "particles"
+    },
+    {
+        "base_ms": 61.121212121212,
+        "ms": 61.876923076923816,
+        "saved_ms": -0.7557109557118196,
+        "touched": "GodRayEnable was true, LensFlareEnable was nil, SSAOControl 1/1, GeometryAOControl 1/1, SSRControl 1/1, SoftBloom 1/1",
+        "tweak": "post"
+    },
+    {
+        "base_ms": 61.46969696969722,
+        "ms": 62.000000000000455,
+        "saved_ms": -0.5303030303032372,
+        "touched": "ShaderLodGlobalValue was 0",
+        "tweak": "shader_lod"
+    },
+    {
+        "base_ms": 61.72307692307693,
+        "ms": 41.09183673469374,
+        "saved_ms": 20.631240188383188,
+        "touched": "DirectionalLight 1/1",
+        "tweak": "sun_shadow"
+    },
+    {
+        "base_ms": 60.5522388059704,
+        "ms": 60.92424242424179,
+        "saved_ms": -0.3720036182713926,
+        "touched": "DynamicShadowEnable was true",
+        "tweak": "dynamic_shadows"
+    },
+    {
+        "base_ms": 60.11940298507493,
+        "ms": 33.23140495867781,
+        "saved_ms": 26.88799802639712,
+        "touched": "",
+        "tweak": "all"
+    }
+]

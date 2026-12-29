@@ -1,0 +1,158 @@
+[
+ {
+  "t_s": 0,
+  "fps": 60,
+  "slowest_1pct_ms": 21.0,
+  "slowest_5pct_ms": 19.0
+ },
+ {
+  "t_s": 11,
+  "fps": 60,
+  "slowest_1pct_ms": 21.0,
+  "slowest_5pct_ms": 19.0
+ },
+ {
+  "t_s": 21,
+  "fps": 54,
+  "slowest_1pct_ms": 35.0,
+  "slowest_5pct_ms": 34.0
+ },
+ {
+  "t_s": 31,
+  "fps": 60,
+  "slowest_1pct_ms": 22.0,
+  "slowest_5pct_ms": 20.0
+ },
+ {
+  "t_s": 42,
+  "fps": 60,
+  "slowest_1pct_ms": 21.0,
+  "slowest_5pct_ms": 19.0
+ },
+ {
+  "t_s": 52,
+  "fps": 59,
+  "slowest_1pct_ms": 28.0,
+  "slowest_5pct_ms": 21.0
+ },
+ {
+  "t_s": 62,
+  "fps": 58,
+  "slowest_1pct_ms": 29.0,
+  "slowest_5pct_ms": 20.0
+ },
+ {
+  "t_s": 73,
+  "fps": 56,
+  "slowest_1pct_ms": 28.0,
+  "slowest_5pct_ms": 20.0
+ },
+ {
+  "t_s": 84,
+  "fps": 54,
+  "slowest_1pct_ms": 40.0,
+  "slowest_5pct_ms": 39.0
+ },
+ {
+  "t_s": 95,
+  "fps": 57,
+  "slowest_1pct_ms": 32.0,
+  "slowest_5pct_ms": 22.0
+ },
+ {
+  "t_s": 105,
+  "fps": 57,
+  "slowest_1pct_ms": 31.0,
+  "slowest_5pct_ms": 24.0
+ },
+ {
+  "t_s": 116,
+  "fps": 56,
+  "slowest_1pct_ms": 35.0,
+  "slowest_5pct_ms": 21.0
+ },
+ {
+  "t_s": 127,
+  "fps": 54,
+  "slowest_1pct_ms": 37.0,
+  "slowest_5pct_ms": 24.0
+ },
+ {
+  "t_s": 137,
+  "fps": 56,
+  "slowest_1pct_ms": 32.0,
+  "slowest_5pct_ms": 21.0
+ },
+ {
+  "t_s": 148,
+  "fps": 55,
+  "slowest_1pct_ms": 35.0,
+  "slowest_5pct_ms": 22.0
+ },
+ {
+  "t_s": 159,
+  "fps": 56,
+  "slowest_1pct_ms": 36.0,
+  "slowest_5pct_ms": 24.0
+ },
+ {
+  "t_s": 170,
+  "fps": 55,
+  "slowest_1pct_ms": 36.0,
+  "slowest_5pct_ms": 23.0
+ },
+ {
+  "t_s": 180,
+  "fps": 35,
+  "slowest_1pct_ms": 64.0,
+  "slowest_5pct_ms": 42.0
+ },
+ {
+  "t_s": 191,
+  "fps": 35,
+  "slowest_1pct_ms": 62.0,
+  "slowest_5pct_ms": 42.0
+ },
+ {
+  "t_s": 202,
+  "fps": 49,
+  "slowest_1pct_ms": 45.0,
+  "slowest_5pct_ms": 27.0
+ },
+ {
+  "t_s": 213,
+  "fps": 48,
+  "slowest_1pct_ms": 44.0,
+  "slowest_5pct_ms": 27.0
+ },
+ {
+  "t_s": 224,
+  "fps": 43,
+  "slowest_1pct_ms": 48.0,
+  "slowest_5pct_ms": 29.0
+ },
+ {
+  "t_s": 234,
+  "fps": 52,
+  "slowest_1pct_ms": 36.0,
+  "slowest_5pct_ms": 24.0
+ },
+ {
+  "t_s": 245,
+  "fps": 53,
+  "slowest_1pct_ms": 34.0,
+  "slowest_5pct_ms": 26.0
+ },
+ {
+  "t_s": 256,
+  "fps": 48,
+  "slowest_1pct_ms": 45.0,
+  "slowest_5pct_ms": 28.0
+ },
+ {
+  "t_s": 267,
+  "fps": 55,
+  "slowest_1pct_ms": 34.0,
+  "slowest_5pct_ms": 26.0
+ }
+]
